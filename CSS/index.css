@@ -85,7 +85,7 @@
     justify-content: center;
     width: 100%;
     max-width: 1200px;      /* Evita que se estire demasiado en pantallas gigantes */
-    margin: 40px auto;      /* Separa esta sección de los bloques de arriba y abajo */
+    margin: 40px 100px;      /* Separa esta sección de los bloques de arriba y abajo */
     padding: 0 20px;        /* Evita que el contenido pegue a los bordes de la pantalla */
     box-sizing: border-box;
 }
@@ -454,6 +454,13 @@ padding: 0px 10px 0px 0px;
       font-weight: 700;
       border-radius: 6px;
       flex: 0 0 40px;
+      overflow: hidden;
+    }
+    .brand .logo img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
     }
     .brand .site-title {font-size: 1.05rem; font-weight: 600}
 
